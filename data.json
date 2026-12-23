@@ -7,6 +7,15 @@
     "linkedin": "https://www.linkedin.com/in/yuvraj-khade-4752b2266",
     "skills": ["MySQL", "JavaScript", "React", "Java", "SpringBoot"]
   },
+        {
+    "name": "Solutions Wave",
+    "image": "https://www.solutionswave.com/assets/img/brand/solutions-wave-mark-48.webp",
+    "github": "https://github.com/solutionswave1",
+    "website": "https://www.solutionswave.com",
+               
+    "skills": ["MySQL", "JavaScript", "React", "Java", "SpringBoot"]
+  },
+       
      {
     "name": "7ames",
     "image": "https://avatars.githubusercontent.com/u/182625884?v=4",
